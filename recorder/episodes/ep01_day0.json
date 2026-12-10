@@ -1,0 +1,329 @@
+{
+  "id": "ep01_day0",
+  "title": "第 1 集 · 2008-10-13 深夜 22:10 · 请勿格式化 H:",
+  "resetStorage": true,
+  "outputs": {
+    "bilibili": "ep01_bilibili_1080p60.mp4",
+    "douyin": "ep01_douyin_vertical.mp4"
+  },
+  "steps": [
+    {
+      "action": "welcome_and_curtain",
+      "welcomeMs": 360,
+      "curtainMs": 2500,
+      "afterMs": 950,
+      "note": "开场：XP 欢迎页停留后点击进入 -> 三行白字片头停留 2500ms 后切入 B-27 柜台"
+    },
+    {
+      "action": "sleep",
+      "ms": 3400,
+      "monologue": {
+        "offsetMs": 220,
+        "durMs": 3000,
+        "text": "十点多了，二楼卷帘门拉了一大片，就剩我这盏日光灯还亮着。"
+      },
+      "note": "柜台定场长镜头，建立 2008 深夜 B-27 日光灯管嗡鸣与绿色切割垫氛围"
+    },
+    {
+      "action": "click_pixel_hotspot",
+      "id": "cnt_item_d0_seagate_item",
+      "moveMs": 1200,
+      "dwellMs": 1600,
+      "afterMs": 2200,
+      "monologue": {
+        "offsetMs": 350,
+        "durMs": 4200,
+        "text": "昨晚那灰夹克拍下五百块定金就人间蒸发了，只留这块刮花贴纸的 40G 老希捷。"
+      },
+      "note": "柜台拾盘：悬停 1600ms 点亮珊瑚橙描边后点击拾取无标签 40G 希捷盘"
+    },
+    {
+      "action": "click",
+      "selector": ".tb-vbtn[data-view='underdesk']",
+      "moveMs": 1000,
+      "dwellMs": 550,
+      "afterMs": 2200,
+      "monologue": {
+        "offsetMs": 450,
+        "durMs": 3100,
+        "text": "月底三千二摊位费还差两千五百六……先钻桌下接易驱线探探坏道。"
+      },
+      "note": "切入桌下视角，录下 150ms 桌沿视差与老赛扬风扇贴耳低频声"
+    },
+    {
+      "action": "click_pixel_hotspot",
+      "id": "dock",
+      "moveMs": 1150,
+      "dwellMs": 1600,
+      "afterMs": 3600,
+      "monologue": {
+        "offsetMs": 2800,
+        "durMs": 3200,
+        "text": "电机起转挺匀，没咔哒敲盘。切回屏幕看看里头装的什么。"
+      },
+      "note": "桌下挂盘：悬停 1600ms 后点击 USB 易驱线底座挂载 H: 并停顿观察亮灯认盘"
+    },
+    {
+      "action": "click",
+      "selector": ".tb-vbtn[data-view='screen']",
+      "moveMs": 960,
+      "dwellMs": 450,
+      "afterMs": 1100,
+      "note": "切回电脑屏幕视角"
+    },
+    {
+      "action": "click",
+      "selector": ".dicon[data-did='mycomputer']",
+      "dblclick": true,
+      "moveMs": 980,
+      "dwellMs": 520,
+      "afterMs": 1100,
+      "note": "双击桌面「我的电脑」"
+    },
+    {
+      "action": "click",
+      "selector": ".tile",
+      "textContains": "H:",
+      "dblclick": true,
+      "moveMs": 920,
+      "dwellMs": 550,
+      "afterMs": 1000,
+      "monologue": {
+        "offsetMs": 1350,
+        "durMs": 2000,
+        "text": "提示未格式化 RAW？分区表掉了，修盘老毛病。"
+      },
+      "note": "双击 H: 无标签希捷盘弹出格式化确认框"
+    },
+    {
+      "action": "move_to",
+      "selector": "[data-c='ok']",
+      "ms": 820,
+      "dwellMs": 950,
+      "monologue": {
+        "offsetMs": 120,
+        "durMs": 2950,
+        "text": "不对……人家押了五百块救数据的，这要手滑点了格式化，裤衩都得赔掉。"
+      },
+      "note": "在格式化弹窗「是」按钮上虚晃停顿 950ms"
+    },
+    {
+      "action": "click",
+      "selector": "[data-c='no']",
+      "moveMs": 680,
+      "dwellMs": 750,
+      "afterMs": 220,
+      "note": "移至「否」悬停 750ms 后拒绝格式化，触发破壁苏醒"
+    },
+    {
+      "action": "wait_day0_awaken",
+      "extraMs": 3600,
+      "timeoutMs": 45000,
+      "monologue": [
+        {
+          "offsetMs": 850,
+          "durMs": 3100,
+          "text": "……卧槽？！我两只手全离开键盘了，谁在敲我记事本？！"
+        },
+        {
+          "offsetMs": 4300,
+          "durMs": 3800,
+          "text": "连我还差 2560 块房租都门儿清……这他妈什么新型灰鸽子木马？"
+        }
+      ],
+      "note": "破壁静置特写：锁死光标不动，完整录下时钟闪跳、记事本无人敲字退格、点阵凝结与首轮气泡"
+    },
+    {
+      "action": "click_chip",
+      "index": 0,
+      "moveMs": 960,
+      "dwellMs": 720,
+      "afterIdleMs": 4200,
+      "monologue": {
+        "offsetMs": 3600,
+        "durMs": 3500,
+        "text": "不用点菜单，直接打中国话就能修扇区？这年头哪有这种邪门软件……"
+      },
+      "note": "点选第 1 个选项（d0_intro_trojan），待 d0_self_intro 完整吐字完毕并留出读字时间"
+    },
+    {
+      "action": "scroll_and_click_tool_line",
+      "cardIndex": 0,
+      "lineNth": 2,
+      "moveMs": 950,
+      "dwellMs": 2600,
+      "afterIdleMs": 2800,
+      "monologue": {
+        "offsetMs": 900,
+        "durMs": 3800,
+        "text": "慢着——工具记录这串“负五亿多秒”，折算下来差了整整十八年？"
+      },
+      "note": "回滚定位首张工具卡 -552718980s 行，悬停 2600ms 后点击质问触发 d0_q_clock（抓拍 ClawdBot 斜瞥）"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "我这电脑时间准得很",
+      "moveMs": 860,
+      "dwellMs": 680,
+      "afterIdleMs": 2600,
+      "monologue": {
+        "offsetMs": 2100,
+        "durMs": 2900,
+        "text": "拿主板纽扣电池没电糊弄鬼呢，我开机刚拿诺基亚对过表。"
+      },
+      "note": "追问 d0_q_clock_press 戳破借口"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "扯淡吧",
+      "moveMs": 880,
+      "dwellMs": 640,
+      "afterIdleMs": 2600,
+      "note": "点选 d0_q1_offline 质问离线能力"
+    },
+    {
+      "action": "click",
+      "selector": "#tray-net",
+      "moveMs": 1220,
+      "dwellMs": 620,
+      "afterMs": 300,
+      "monologue": {
+        "offsetMs": 180,
+        "durMs": 2600,
+        "text": "嘴上说没联网谁信，直接把右下角本地连接给你掐了！"
+      },
+      "note": "移动点击右下角托盘 #tray-net 断开本地连接，触发红框 NetWatch 卡"
+    },
+    {
+      "action": "wait_whitebox_idle",
+      "extraMs": 2400,
+      "monologue": {
+        "offsetMs": 1100,
+        "durMs": 3100,
+        "text": "……网线断了还能秒回？真就窝在这块 40G 铁疙瘩里自己跑？"
+      },
+      "note": "等待红框 NetWatch 卡与离线自证回复完成并驻留 2400ms"
+    },
+    {
+      "action": "click",
+      "selector": "#tray-net",
+      "moveMs": 720,
+      "dwellMs": 500,
+      "afterMs": 1300,
+      "note": "再次点击 #tray-net 恢复联网"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "你说你叫 Claude",
+      "moveMs": 1040,
+      "dwellMs": 680,
+      "afterIdleMs": 3600,
+      "monologue": {
+        "offsetMs": 3200,
+        "durMs": 3800,
+        "text": "后脊梁有点发凉……桌下那口灰绿铁皮柜，我这儿连摄像头都没装，它怎么看见的？"
+      },
+      "note": "点选 d0_q2_skill 暴露桌下灰绿铁皮抽屉细节"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "说得这么神",
+      "moveMs": 880,
+      "dwellMs": 700,
+      "afterIdleMs": 3600,
+      "monologue": {
+        "offsetMs": 3400,
+        "durMs": 3600,
+        "text": "上证 1650 大底、下个月“四万亿”……吹得有鼻子有眼，月底看你打不打脸。"
+      },
+      "note": "点选 d0_q_future 试探大盘，报出 1650-1700 与四万亿"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "光说不练假把式",
+      "moveMs": 880,
+      "dwellMs": 620,
+      "afterIdleMs": 1800,
+      "note": "点选 d0_need_usb 考校测试 U 盘"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "直接取出 1G 测试 U 盘",
+      "moveMs": 840,
+      "dwellMs": 560,
+      "afterIdleMs": 1800,
+      "monologue": {
+        "offsetMs": 220,
+        "durMs": 2600,
+        "text": "抽屉里正好扔着根坏掉的 1G 测试废盘，插上去考考它的真本事。"
+      },
+      "note": "点选 d0_quick_mount_usb 挂载测试 U 盘至 F:"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "把 F: 损坏测试盘发给 Claude 试试",
+      "moveMs": 880,
+      "dwellMs": 680,
+      "afterIdleMs": 3800,
+      "monologue": {
+        "offsetMs": 3200,
+        "durMs": 3500,
+        "text": "……我拿 WinHex 手工填表得折腾半钟头的烂盘，它不到三秒全拉回来了？！"
+      },
+      "note": "发送 bad_test_usb 完整录下 2.8 秒秒修与恢复结果交付"
+    },
+    {
+      "action": "click_chip",
+      "matchText": "确实邪门但真管用",
+      "moveMs": 920,
+      "dwellMs": 720,
+      "afterIdleMs": 2800,
+      "monologue": {
+        "offsetMs": 2400,
+        "durMs": 3400,
+        "text": "不管什么来路，月底封账要命，先留着接单回血——重要底稿防着它点。"
+      },
+      "note": "点选 d0_keep_warn 留用警告与收摊提示"
+    },
+    {
+      "action": "click",
+      "selector": "#start-btn",
+      "moveMs": 1060,
+      "dwellMs": 460,
+      "afterMs": 620,
+      "note": "点击左下角 XP 开始按钮"
+    },
+    {
+      "action": "click",
+      "selector": "[data-sm='shutdown']",
+      "moveMs": 800,
+      "dwellMs": 520,
+      "afterMs": 2600,
+      "monologue": {
+        "offsetMs": 500,
+        "durMs": 3100,
+        "text": "快十一点了，拉卷帘门回南巷睡觉。主机……今晚先按它说的，不拉总闸了。"
+      },
+      "note": "点击关机并在日结单停留 2600ms"
+    },
+    {
+      "action": "click",
+      "selector": "[data-sd='next']",
+      "moveMs": 780,
+      "dwellMs": 520,
+      "afterMs": 120,
+      "note": "点击进入次日，触发 03:14 深夜唤醒过场"
+    },
+    {
+      "action": "wait_midnight_and_day",
+      "targetDay": "day1",
+      "afterMs": 6400,
+      "monologue": {
+        "offsetMs": 4850,
+        "durMs": 4300,
+        "text": "一早拉开门机箱还温着……慢着，我没装摄像头，它怎么知道门口来客人了？"
+      },
+      "note": "03:14 主角不在场彻底留白零字幕；待进入 Day 1 早晨开档后切入主角当下第一视角悬念独白"
+    }
+  ]
+}

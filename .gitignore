@@ -1,0 +1,5 @@
+node_modules/
+recorder/node_modules/
+recorder/.tmp/
+.DS_Store
+Thumbs.db

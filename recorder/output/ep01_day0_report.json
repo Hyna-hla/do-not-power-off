@@ -1,0 +1,43 @@
+{
+  "id": "ep01_day0",
+  "biliOut": "D:\\Desktop\\Claude\\recorder\\output\\ep01_bilibili_1080p60.mp4",
+  "douyinOut": "D:\\Desktop\\Claude\\recorder\\output\\ep01_douyin_vertical.mp4",
+  "bgmUsed": null,
+  "subtitleCount": 20,
+  "douyinModeAIntervals": [
+    [
+      41.16,
+      151.72
+    ],
+    [
+      159.6,
+      166.11
+    ]
+  ],
+  "framesCaptured": 9559,
+  "totalDurationSec": 166.114,
+  "audioOffsetSec": -0.1247,
+  "audioStats": {
+    "webAudioTaps": 468,
+    "htmlAudioTaps": 16,
+    "playedUrls": [
+      "http://127.0.0.1:56791/assets/sfx/notify.wav",
+      "http://127.0.0.1:56791/assets/sfx/logon.wav",
+      "http://127.0.0.1:56791/assets/sfx/hw.wav",
+      "http://127.0.0.1:56791/assets/sfx/notify.wav",
+      "http://127.0.0.1:56791/assets/sfx/excl.wav",
+      "http://127.0.0.1:56791/assets/sfx/balloon.wav",
+      "http://127.0.0.1:56791/assets/sfx/notify.wav",
+      "http://127.0.0.1:56791/assets/sfx/balloon.wav",
+      "http://127.0.0.1:56791/assets/sfx/balloon.wav",
+      "http://127.0.0.1:56791/assets/sfx/notify.wav",
+      "http://127.0.0.1:56791/assets/sfx/hw.wav",
+      "http://127.0.0.1:56791/assets/sfx/balloon.wav",
+      "http://127.0.0.1:56791/assets/sfx/notify.wav",
+      "http://127.0.0.1:56791/assets/sfx/start.wav",
+      "http://127.0.0.1:56791/assets/sfx/unhw.wav",
+      "http://127.0.0.1:56791/assets/sfx/notify.wav"
+    ]
+  },
+  "runtimeErrors": []
+}
